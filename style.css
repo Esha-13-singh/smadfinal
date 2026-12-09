@@ -1,0 +1,153 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+
+/* Loads Julius Sans One on every page */
+@import url("https://fonts.googleapis.com/css2?family=Julius+Sans+One&display=swap");
+
+/* ===== OCEAN COLOR PALETTE (change colors here) ===== */
+:root {
+  --sea-deep: #0B3C5D;
+  --sea-mid: #1D6A96;
+  --sea-light: #8BB6CC;
+  --sea-foam: #CDE3EB;
+  --sea-mist: #EEF6F9;
+  --ink: #1F3A4A;
+
+  /* link colors */
+  --bs-link-color-rgb: 29, 106, 150;
+  --bs-link-hover-color-rgb: 11, 60, 93;
+}
+
+/* ===== PAGE BACKGROUND ===== */
+body {
+  background-color: var(--sea-mist);
+  background-image: linear-gradient(180deg, #D9EBF3 0%, var(--sea-mist) 45%, #F8FCFD 100%);
+  background-repeat: no-repeat;
+}
+
+/* ===== HEADINGS (your fonts and background kept) ===== */
+h1 {
+  background-color: #8BB6CC;
+  font-family: "Julius Sans One", sans-serif;
+  color: var(--sea-deep);
+  letter-spacing: 0.15em;
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+}
+
+h2 {
+  background-color: #8BB6CC;
+  font-family: "Julius Sans One", sans-serif;
+  line-height: 1.5;
+  color: var(--sea-deep);
+  letter-spacing: 0.08em;
+  padding: 0.35rem 1rem;
+  border-radius: 0.5rem;
+}
+
+h3 {
+  font-family: Georgia, serif;
+  color: var(--sea-mid);
+}
+
+/* ===== BODY TEXT ===== */
+ul {
+  font-family: Georgia, serif;
+}
+
+p,
+li {
+  font-family: Georgia, serif;
+  color: var(--ink);
+}
+
+li::marker {
+  color: var(--sea-mid);
+}
+
+/* ===== NAVIGATION ===== */
+nav.navbar {
+  background-color: var(--sea-deep) !important;
+  --bs-navbar-color: var(--sea-foam);
+  --bs-navbar-active-color: #ffffff;
+  --bs-navbar-brand-color: #ffffff;
+  --bs-navbar-brand-hover-color: var(--sea-foam);
+  --bs-navbar-toggler-border-color: rgba(255, 255, 255, 0.4);
+}
+
+.navbar-brand {
+  font-family: "Julius Sans One", sans-serif;
+  letter-spacing: 0.12em;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.navbar .nav-link {
+  border-radius: 0.4rem;
+}
+
+.navbar .nav-link.active {
+  border-bottom: 2px solid var(--sea-light);
+}
+
+/* Navigation hover (yours) */
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  background-color: #CDE3EB;
+  color: #000;
+}
+
+/* ===== CARDS ===== */
+.card {
+  border: none;
+  border-top: 5px solid var(--sea-mid);
+  border-radius: 1rem;
+  background-color: #ffffff;
+  box-shadow: 0 6px 18px rgba(11, 60, 93, 0.12);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(11, 60, 93, 0.2);
+}
+
+/* ===== IMAGES ===== */
+img.rounded {
+  border-radius: 0.75rem !important;
+  box-shadow: 0 4px 12px rgba(11, 60, 93, 0.15);
+}
+
+.edu-img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+/* ===== FOOTER ===== */
+footer.bg-body-tertiary {
+  background-color: var(--sea-deep) !important;
+}
+
+footer.border-top {
+  border-top: 4px solid var(--sea-light) !important;
+}
+
+footer .text-body-secondary {
+  color: var(--sea-foam) !important;
+  font-family: "Julius Sans One", sans-serif;
+  letter-spacing: 0.1em;
+}
+
+
+.banner-img {
+    width: 90%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    object-fit: cover;
+    border-radius: 0.375rem;
+    display: block;
+    margin: 0 auto;
+}

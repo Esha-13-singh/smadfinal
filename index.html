@@ -1,0 +1,154 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <!--
+    AI Use Disclosure:
+    Tool(s): Claude (free version)
+    Purpose: Helped code for me.
+    Human Role: I selected the layout, colors, what I wanted for certain elements (ex: cards), created the "Live The Blue Life" image, and verified responsiveness manually.
+    -->
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore marine wildlife, learn why ocean conservation matters, discover threats to ocean ecosystems, and find ways to help protect our blue planet.">
+    <meta name="author" content="Blue Life">
+
+    <title>Home | Blue Life</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="style.css" rel="stylesheet">
+  </head>
+
+  <body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-sm bg-body-tertiary border-bottom" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Blue Life</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="animals.html">Animals</a></li>
+            <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="threats.html">Threats</a></li>
+            <li class="nav-item"><a class="nav-link" href="how-to-help.html">How To Help</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container flex-grow-1">
+
+      <div class="row">
+        <header class="col-12 py-4 text-center border-bottom">
+          <h1>Blue Life</h1>
+        </header>
+      </div>
+
+      
+
+
+<!-- BANNER IMAGE CAROUSEL -->
+<div class="px-3 px-md-5">
+  <div class="row mt-5">
+    <div class="col-12">
+
+      <div id="bannerCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <img src="banner.jpg" class="banner-img rounded d-block mx-auto" alt="Live the Blue Life banner">
+          </div>
+
+          <div class="carousel-item">
+            <img src="pexels-andromeda99-36982268.jpg" class="banner-img rounded d-block mx-auto" alt="Fish in coral reef">
+          </div>
+
+          <div class="carousel-item">
+            <img src="pexels-wewe-yang-2383099-4411714.jpg" class="banner-img rounded d-block mx-auto" alt="School of fish">
+          </div>
+
+          <div class="carousel-item">
+            <img src="pexels-graham-henderson-37078134-7169288.jpg" class="banner-img rounded d-block mx-auto" alt="Stingrays">
+          </div>
+
+        </div>
+
+        <!-- Previous Arrow -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+
+        <!-- Next Arrow -->
+        <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+      <!-- WHY OCEANS MATTER: text left, image right -->
+      <div class="px-3 px-md-5">
+        <div class="row my-5 align-items-start">
+
+          <div class="col-12 col-md-7">
+            <section id="why-oceans-matter">
+              <h2 class="fw-bold">Why Oceans Matter</h2>
+              <p>Our oceans serve many purposes; after all, it's the planet's heart. Let's dive into some of the most important reasons oceans matter.</p>
+
+              <ul>
+                <li>The ocean produces around 70% of Earth's oxygen.</li>
+                <li>The ocean regulates our climate. It soaks up heat and transports warm water to the poles and cold water to the tropics, helping regulate extreme temperatures.</li>
+                <li>15.7% of animal protein consumed globally comes from fish, showing how the ocean is an important source of food. Humans have also used sea plants in cooking.</li>
+                <li>The ocean is home to a multitude of animals, including dolphins, stingrays, and sharks. Protecting the ocean means protecting them.</li>
+              </ul>
+            </section>
+          </div>
+
+          <div class="col-12 col-md-5">
+            <img src="pexels-ben-mack-6775303.jpg" class="img-fluid rounded" alt="Large ocean wave crashing with white spray">
+          </div>
+
+        </div>
+      </div>
+
+      <!-- WHAT IS MARINE CONSERVATION: image left, text right -->
+      <div class="px-3 px-md-5">
+        <div class="row my-5 align-items-center">
+
+          <div class="col-12 col-md-5">
+            <img src="pexels-fernando-b-m-3624021-16725905.jpg" class="img-fluid rounded" alt="Coral reef with a large sea fan, a dark batfish, and schools of fish swimming above">
+          </div>
+
+          <div class="col-12 col-md-7">
+            <section id="marine-conservation">
+              <h2 class="fw-bold">What is Marine Conservation?</h2>
+              <p>Marine conservation is the protection and sustainable management of ocean and sea ecosystems, species, and habitats to prevent human damage and exploitation.</p>
+            </section>
+          </div>
+
+        </div>
+      </div>
+
+    </main>
+
+    <footer class="py-4 text-center border-top bg-body-tertiary">
+      <p class="mb-0 text-body-secondary">Blue Life &copy; 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+  </body>
+</html>
